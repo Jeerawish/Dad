@@ -1,7 +1,25 @@
 {
- "generated": "2026-12-20T21:35:51Z",
+ "generated": "2026-12-21T05:39:18Z",
  "source": "Google News",
  "items": [
+  {
+   "title": "ARENA slings $14.5 million at CSIRO spinout to replace gas with solar steam",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3Via1cxTWdxQm5ua2xHSktseFRtNFJCUW5CQ3hUaFNUaFlCZ2NpM09MVHlVeHc5ajhqSFVSdE1ES002bnJ1bldnOVlOUjdLZFB6Sks5Q0loQVdTZ0tIME1EbTQxR09aMkw5T3NjenVKcUFhNUVWSkFxanh0MFpvSzlJY0dpbFgyR1pfckplbzhPbEY2TkpBTjlQeVdCY011MjhPbjhlSXhBYnFqemhnNzlHdmhmZ1UyVFE?oc=5",
+   "source": "Startup Daily",
+   "pubDate": "2026-12-21T02:59:29Z"
+  },
+  {
+   "title": "China is winning from a green trade boom that Trump rejected",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3J6aGpWQ0cwTFlXaWpoTUFYcXd2ZzZBRmRHaWZmLXVnajBDaGRuNS1xaVFjc251QVU1WEhPVllVNG9Ib3o0aWZEX1g5R1BrOUp5cGpoQUhDb2sxazlvV3pIcVJiY1B0bkF5TzFWMEw4bFIwckxNQ3lnalExS2tRblQ4c2NoQ01qdHhabldqTQ?oc=5",
+   "source": "The Japan Times",
+   "pubDate": "2026-12-21T00:50:00Z"
+  },
+  {
+   "title": "Simple 3D body cues shape human social judgments and improve AI predictions",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tQjBrTk9VUVF1VkZLTE5rTERjbXg0YzFESmdabnltSUdwZVh1d1pxUTZhcFEzcVE5WEV6bHZwdUsyRUVWelpha1VaWjZSUmdzU2EzNzFTR0YwU3NXLU5ySEtVVkhRQ2ZKWXJDX2lWdl9tUE1G?oc=5",
+   "source": "Tech Xplore",
+   "pubDate": "2026-12-20T17:30:02Z"
+  },
   {
    "title": "All or Nothing: 7 Signals That Will Shape Cleantech in 2027",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOW9VNDdJaUpVOXY3T3BTbUJJRWNHRlJJcWhLRGRqMkppX2wtdGRCaElvSUJ6NFotZ1NJcVdNeDJNNkJyZ3pURW5od1dIdlNKZ2lNa3pRaVBaU3M5UGJHcE9rMmtPc3c1SWNGWlhDZlZvTDRCUk1idjNwdF9IMkwwdHp0OTIxQWJD?oc=5",
@@ -10,15 +28,15 @@
   },
   {
    "title": "Climate Innovation Pakistan Grows Portfolio to 23 Startups",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVzJneFVMelRNd3ZWQ0phN2FtY2ZMYkN0dW16Y2hmWktsTGRRYnZCQnVRQVZ1M3p0QUJLYlhzdEF6MjFaSlhqT3kwNHN6bG43d0o0Rl9rMFRZU0Z6S1JFOW9ObU1xUEh5eWltQ3Nuc2xwamFZakROQk9oUDR3ZHN0RVFEck1vOVVOaVRvaGxVTzhxY050am4zOWRR0gHuAkFVX3lxTE9vM0p5dXZKeWlfV0VGOE1YRXR2RVJLVms2SkJuZDlJM2JMbG5oaHBrU1E1dEVrdS1HVU9NWjBsSHA2VjJLeUtNRFg2QXJWZFc0YlNQN180ZVpYZEtiSjM2dy11eFVkSHo3MlozSDlsTzVlS2M0M1p5RDdtZHV5UUJVOWROWFBKNWlyb1BleTAyeDhzN0RkekxjOTdqcllpYkI4SmFWOXZIcS1Ed2MxNndicmhkbmtFeDlSMFotbm44ZVMxbmRCSUtZT29TR2loTWgxMTJ5c001TE50LVRiTjlFdGNiQTh0M21xcFcxZVpZeVEtWk4xZXI3UXd5clBCZGdJdVZLR1ZDSEdhU2NfbWpDRFVMeEVzUThYclNaaEZwejMtYjZzVlZjWGpia0Y1aUhMb1ZOMWo0cXBjdkJxandVSjFrVnd1eFd4U3E0Yk1lVXpEejduM3VNdmpWRklHSERDMjZSWE9HWmtQSVJUQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVzJneFVMelRNd3ZWQ0phN2FtY2ZMYkN0dW16Y2hmWktsTGRRYnZCQnVRQVZ1M3p0QUJLYlhzdEF6MjFaSlhqT3kwNHN6bG43d0o0Rl9rMFRZU0Z6S1JFOW9ObU1xUEh5eWltQ3Nuc2xwamFZakROQk9oUDR3ZHN0RVFEck1vOVVOaVRvaGxVTzhxY050am4zOWRR0gGfAUFVX3lxTE0tTUZaRm5JdGJZTDZ6REZXVzJLRUxtcE51dlViYTZpSlVhT1N1M2xzU3dlRkViSmVrcU1oMlRObGxRTVlYcGxXZHBZLVdTNVMzQkZVd2tQcHRFbHpkd0lfZWxkM1NiX085N0lFb0EtWFlBZXBBMGpVM3FPcHFndkVPNnJ6eFRJelFNZUNEYTlUR3E1d1JNaUlVNlJvV3E2dw?oc=5",
    "source": "ProPakistani",
    "pubDate": "2026-12-20T14:23:04Z"
   },
   {
-   "title": "JE Cleantech Holdings Limited Stock Price Today | JCSE Live Chart & News",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iM1hHYUVRQ1pkWHIzMWY3LXJSa3NXakN3bmY0LWJCVzJvY2Q5dHFkblRyamtyMm5HNzZMdWRaZXY1eFFTaWZkR3FnWFF3cVpRbFFWaFN4SVdOeXF5RGtZWg?oc=5",
-   "source": "Traders Union",
-   "pubDate": "2026-12-20T14:10:34Z"
+   "title": "Nayara Energy commits ₹27.5 cr to IIM Mumbai to support innovation",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVl2eEhqazB2MXMwdmlGVEk0R1hBWE9NTW5wWFQyY1BJQVN1YlRhbV9nNnFFaVdOd20zVmJnVXhpZzdMaGtDZjV4VTZGcHBRa2xLY01uRjhKSGtPSk9SYjhhUS1tbE50Z3BkNnYwbnd2RTZscHRvUm9nNUpZUHdHVDlxNmxuVGdfNDJOM1pwdTh4MHlwQ3JGRm5zVGdzWkJSWXlTaklUZHNBelg3WDlFTnJOOXB4THJubkRpTy1fMFJOc1I4c0dyQUtsakpKQ2dYWHfSAdcBQVVfeXFMT3NkM25yb2d6QjhaZi1lamV3dzlJNmsySy1xSGxWR3ZSSFFCTE1zMkpVc0ZWMnU4TXh2YW9UaldDRDZWMlAzUkNLUUNJTjhFR3Z3bWFhdzhXcXM0SWk0SUFvdDRlTDdGMFYzV0FoUjR1cXd1dmZ6X2d4Uk9vOWMyNE1VdnVGRjl1TnBOOC1uNmJVZGJieEJOLVlkMW45cnBRTEdwakpFME1Lb3BfOE8wSlRYM21qSjQyZm9NaUN5N185RUJ2MnZleVEtcGw2ZHFnZVhOOWRLOVU?oc=5",
+   "source": "ET Auto",
+   "pubDate": "2026-12-20T14:02:42Z"
   },
   {
    "title": "'It’s a significant milestone': How hospital is leading the way with innovative low carbon heating",
@@ -27,16 +45,16 @@
    "pubDate": "2026-12-20T09:00:00Z"
   },
   {
-   "title": "Nayara Energy commits ₹27.5 cr to IIM Mumbai to support innovation",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVl2eEhqazB2MXMwdmlGVEk0R1hBWE9NTW5wWFQyY1BJQVN1YlRhbV9nNnFFaVdOd20zVmJnVXhpZzdMaGtDZjV4VTZGcHBRa2xLY01uRjhKSGtPSk9SYjhhUS1tbE50Z3BkNnYwbnd2RTZscHRvUm9nNUpZUHdHVDlxNmxuVGdfNDJOM1pwdTh4MHlwQ3JGRm5zVGdzWkJSWXlTaklUZHNBelg3WDlFTnJOOXB4THJubkRpTy1fMFJOc1I4c0dyQUtsakpKQ2dYWHfSAdcBQVVfeXFMT3NkM25yb2d6QjhaZi1lamV3dzlJNmsySy1xSGxWR3ZSSFFCTE1zMkpVc0ZWMnU4TXh2YW9UaldDRDZWMlAzUkNLUUNJTjhFR3Z3bWFhdzhXcXM0SWk0SUFvdDRlTDdGMFYzV0FoUjR1cXd1dmZ6X2d4Uk9vOWMyNE1VdnVGRjl1TnBOOC1uNmJVZGJieEJOLVlkMW45cnBRTEdwakpFME1Lb3BfOE8wSlRYM21qSjQyZm9NaUN5N185RUJ2MnZleVEtcGw2ZHFnZVhOOWRLOVU?oc=5",
-   "source": "ET Auto",
-   "pubDate": "2026-12-20T05:50:48Z"
-  },
-  {
    "title": "Korean firms seek Nepali partners for green technology, clean energy projects",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUFnTlBMZ2hFbGlITC1CNFJzNFFtbGdnQnRyQ0hEdjJKWFhuWXNLTUVCa1Y0WS1IZy1ONlBvT040UVJaOFNJMmhWUHVnc0hycWQtd3l5ck1iSWt5ZzRNRU9uNHNRNlY2dnp3SHFTRnA5TG0wNGpTQTIyb1lfY2lOamhYSUZVNFRLV0QyelEtekNfLUpodUNIZlIzN245dzI4dlBMeDFrdk1tXzhuSGV0NVpCb19hVTDSAVxBVV95cUxQTGNZeGEzN1Rmb3J0REt2Vy1NUnZheDBZaWE2RnNxVmMzUnNWLW43aVJaWFJCbU9jLU00elVBemJ1N1JNWC1iMzdVU2dWb01QY19fdWZRdVNqN1Y1Vw?oc=5",
    "source": "The Himalayan Times",
    "pubDate": "2026-12-20T04:14:23Z"
+  },
+  {
+   "title": "Tamil Nadu CM C Joseph Vijay Arrives in Oslo to Attend 2026 Nobel Peace Prize Ceremony",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTHBZd1hCdndza0JlRlhrN0MxRUV3SjJyTFhfV01qRXEwWERvT0RQZEtBc1ZNTnhlVXdZVWZiVldROEJYUW16MlpNVXk0bGtRcldzOHhpLUxvdHdpbm90ak4yOENXUWtnQ195eHpsVEx6RXM?oc=5",
+   "source": "LiveChennai",
+   "pubDate": "2026-12-20T02:44:18Z"
   },
   {
    "title": "Earthshot Prize Sydney 2027: $800m follow-on for clean tech",
@@ -69,12 +87,6 @@
    "pubDate": "2026-12-19T12:48:05Z"
   },
   {
-   "title": "Top 10 Best Water Tech Companies In India In 2027",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGhJZ2RnSmxPSFR5NDItbnZoOS1XRURKZ1FnSXFDdHFMeWJzZXJVUG4tTVlMcUNpb2V5MkswX1h6U3dabFFKVTRmeUFOaDR3VzRYOEVpYlV2N01teDhzcno5V0dIY2VTbXNpYTk5eU5PSFQzaDdCUTFQZGNqZHRYWi1zanhudFktclpycm9R?oc=5",
-   "source": "Inventiva",
-   "pubDate": "2026-12-19T12:20:39Z"
-  },
-  {
    "title": "HBL Zarai and Green Accelerator Partner to Advance Pakistan’s Agricultural Transformation",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmd2dkd3UmJHWExmV0I3U0FqSFAtb1IxTmZpdGZBUllRV3NmbURPNWtsc0t1cDJBTnNORHNsMDhWemQwNVh6a2g2SXd3UG9hZHNISm9veDBFbHllNURROFVWdXRRLW16MzJqM1AyQkNCNnNDT3lDS0FyTzNqY2s0WTBvMEZudUlxQ3dfMnBGY2J6c3pKYkVpcnIxd2JBcTJXc3k1N2dfVDVOdG1yMmM2X21kQXcyYjFkdlUxVjNHcGNCUdIBxwFBVV95cUxPckg3emgwM3VlS0xQRDBYVU42V0pBNHRLZHpLV1RrajlQTEJBMk0xaGRrYkgzbXptaHlybk9oczZhTlVndDljaDVWR3dmSHRKZFVBWXQ3UUN4STZ6UVg2T2hLZnFER2VkTWtySGZyaS1Uci14eG5oOGY5cWpBaVYyODdjN05XcTRFYlI1bWo3b2pFMTd6RHp6MmZvY0RvYlBFQU9ubVFrcFdDaV9wVlRIWERXVXhsYWxfNU43VjNZMjBuM2U3Um1r?oc=5",
    "source": "ProPakistani",
@@ -94,7 +106,7 @@
   },
   {
    "title": "Nayara Energy Bets ₹27.5 Crore On IIM Mumbai, Startups & Green AI Take Centre Stage",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3J2SkI3ODJSYXdBd2wyejF1N3liRjVQbzdTSmVhcS1kaC1TbEpQT19QbHF3WWNlSDZaYVdQVS00MHpxcm8yMlJlM3NEcjI2QW5TSkJkeEw3NFExNktHVTROd0FrVWdocTNGTHRCSC1EWEZYb2F5WndRRDV6UGpuT2oyZmxsX2ZCVVFLRDRnVUluUExYT0FfbU45RUtIV3Y5Q1BjdGpidTB1TExiaW1YYWxuVWxWOS1neURN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3J2SkI3ODJSYXdBd2wyejF1N3liRjVQbzdTSmVhcS1kaC1TbEpQT19QbHF3WWNlSDZaYVdQVS00MHpxcm8yMlJlM3NEcjI2QW5TSkJkeEw3NFExNktHVTROd0FrVWdocTNGTHRCSC1EWEZYb2F5WndRRDV6UGpuT2oyZmxsX2ZCVVFLRDRnVUluUExYT0FfbU45RUtIV3Y5Q1BjdGpidTB1TExiaW1YYWxuVWxWOS1neURN0gHAAUFVX3lxTE82QWJMbVFoVUZDRnFja3lpRTZKQU9ob01vbXdXVmVlLTB0TkFtNEhtaURWT0tMeHZIWmVoWURVdE1QUVFXMHYwOFpCWnJYUzhaNHo3eWZLeTFuY3ZIQkVEZ0ppNkw1MEJCWHBsbXZlU04teEZPcmtOb3NGcklkaVhnT3VKdGdYdU9mYU1QZG1tZDg5MVEzd0UxcUpDT2RtUlJhWWNleDN1X3VteGN6UUZQUGU5WVZFWGtvV1RZWlhEWg?oc=5",
    "source": "Free Press Journal",
    "pubDate": "2026-12-19T07:05:06Z"
   },
@@ -103,6 +115,12 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGt6eXBkNUtydnpFYmd1TzRpZ0NueDV1c1U5UnNRU0JJcEMwSy05dUhaWk5pb2Z3NnN2QkNjNEJiSWJtLTA4Q0VPNWZpLTdRT01WSDlCclZlOTZXWGZSMlZuaUp6bzdDWmRINUE2WEhfTS1KaTgxOUwyUVg4R3AxZzhMNGt2elFra05mRGhnN1d1TTdXTVI0Y3NJTzIwOXlmYTNwNThn?oc=5",
    "source": "cnhinews.com",
    "pubDate": "2026-12-19T05:15:00Z"
+  },
+  {
+   "title": "Top 10 Best Water Tech Companies In India In 2027",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGhJZ2RnSmxPSFR5NDItbnZoOS1XRURKZ1FnSXFDdHFMeWJzZXJVUG4tTVlMcUNpb2V5MkswX1h6U3dabFFKVTRmeUFOaDR3VzRYOEVpYlV2N01teDhzcno5V0dIY2VTbXNpYTk5eU5PSFQzaDdCUTFQZGNqZHRYWi1zanhudFktclpycm9R?oc=5",
+   "source": "Inventiva",
+   "pubDate": "2026-12-19T04:55:46Z"
   },
   {
    "title": "Frontieras Pitches FASForm Coal Technology as Waste-Reducing Industrial Solution",
@@ -121,6 +139,12 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUFkcGp3eGFTMXJlazNhQk5QS3VfNlRxd2dJS2JkVmpIb3BvR24wX19qZ3ZKcEVfUG5lVFhYNjVJdGZHM3lIMWp1YlljVDRqWm5SdDdsUXZfWmFvQXBMMWZWNjVGbVBOVTdnWWhGRXVpdTRrQmdCS1N2NUlDb01Rekk2VVEtdnBMQ2tveG5HQWpLbjFlVnpTRmVQbkw5dkE?oc=5",
    "source": "The University of Lahore (UOL)",
    "pubDate": "2026-12-18T21:22:28Z"
+  },
+  {
+   "title": "CVW Sustainable Royalties Inc. (CVW.V) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MWGxNNEhKYUpTdldUa0hmcGh4N0o0SjdWSjN0c0pLNEdhczhaNFdYNEw5RlZjZkxielpzcnJpRXVhNnItanJGWmxkLUFMdnAxVXc4?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "pubDate": "2026-12-18T20:58:03Z"
   },
   {
    "title": "Nickel for clean tech: What Europe and Indonesia bring to the table",
@@ -195,6 +219,12 @@
    "pubDate": "2026-12-18T12:00:01Z"
   },
   {
+   "title": "Study: Environmental technology imports boost Estonian firms' productivity",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaW84b3ltX3BuS2dtY3NwOWFFVzRMMVd1YmtaZ1FoeC15ZGNYUENzSVV3bmFGRlRzTHNUeWUzT3J5aENoWTJpY2hzdHJwODRXU2haNXkxUC1FOGNYeW9Vd2JPeS03RThfWUQ0eXRrU3BYVTcwMGJhODdvXzFVdjBwLVlBdUg2VXZzSTZnQmI2TUh2MC1IYUdvSFpYZGhNRXVsNUhqbUx3?oc=5",
+   "source": "ERR",
+   "pubDate": "2026-12-18T11:21:00Z"
+  },
+  {
    "title": "RNS Hotlist December 18: Arkle, Capital Metals, Character Group, CleanTech, ECR Minerals, GENinCode, Sunda Energy, Tharissa, Yellow Cake",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYVpNN1VZdVNGT3piQjRXS0NRVVpvYTNka0dsZlRTTHVuUXhMTmxsR3J4QUlfVzFjODdDQjFHc0Q3bjBxVWxYdUlzYWZBeHQ4Y3hYclcwa19kbFBQenctV0dsalUzMk8zOWNvYXprVVp3bWg3U1cxak1CdFFKVmRuY29GSmUxRXBUcTVUblp1U3ltdnk3MF9KT2pDLTZRTEx0Tk9oNmh1WFlGRGJEM2tra3R4Y2tPZlVwVklxS09zcTRFd1J1ZnZqcFF2V0M0QUhCWHp6ejkzLUkzSXNsd0F2Z2tWVnd5TEpleEw1cVNueGlUZmlSNEE?oc=5",
    "source": "Vox Markets",
@@ -223,6 +253,12 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdVNoSS1abWtHdGtGWW04VjU4OGVHTmw3WE84b1pobGRrVEdNVHNwWkVfamM1eVdaeTlnX2JSWGE2Nk1YWDRoeEtWeTRvY3VfdlpkYWdBYWpHV0JXdEhiRzVidnlVMjlIbkozeWp2LWRnallZc0tGdjZldEpmN2VfZ2dkUUVneUY4V3JrYUJMRDNNQQ?oc=5",
    "source": "Tech Xplore",
    "pubDate": "2026-12-18T10:00:06Z"
+  },
+  {
+   "title": "Powering Thailand’s green and digital growth through project-led co-operation with Hong Kong",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Cbkw1MHI0dTV0NEJNckpjVkhSbUVnUGdpZ3NZckY5dS1qVk5DWk1BZVJmY0hRRjlqandzUndNRXprM0RHWGZHT00xSEQ3Vms4aGY4MmVqYzRJU3lvR042b3lJSXktQQ?oc=5",
+   "source": "Nation Thailand",
+   "pubDate": "2026-12-18T09:43:00Z"
   },
   {
    "title": "Saatvik subsidiary secures 100 MWac solar EPC order in India",
@@ -261,12 +297,6 @@
    "pubDate": "2026-12-18T05:35:00Z"
   },
   {
-   "title": "SK Hynix Joins Forces with the Ministry of Planning and Budget to Foster the Carbon Removal Industry",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkQW5CR1MwbWM4Yl9NdnZlOUY0cHZrNnN3YWJRZjVMVEYwVUJPSTdrUWtJUDN4bUZVSmRYa3EwbFlld1p1TWY5VzhHUFZnWENzSTNNUnhNTlVINU1tVzRrSTZOWE44RXFYOEw4OA?oc=5",
-   "source": "뉴스웍스",
-   "pubDate": "2026-12-18T05:08:28Z"
-  },
-  {
    "title": "Green Technology Metals Limited (ASX:GT1) Appoints Cameron Henry as Executive Chair and MD After John Young Retires",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOEFHM2ZucE9CdFBWeDdLSUdFNHd6V3M4b2JtRUJ5NUFpTnczajdLcjEyVHgtZ0Nmem5lUGZoOUxaWEZJM0t3MkdDX0w0SlIyTWZ0UHpYdmZvdHlKeUNnbVR6bWl5SVZjUzd4QmtvLUhSakJidlRJSWdsa2ZnV0lhWURXNVdQdFZ3SzBZeS00Q3h4YUhSWDhzN1BSTUUtcElQck9FaGVBbFpma2prLUpfdVk2ang3cU1OcGJjai1Ra293VElHY3RYRXlVMzF3RzZxVy1BSjA5b1dPUWVHY2RBVg?oc=5",
    "source": "Kalkine",
@@ -289,12 +319,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NZ1U0cDhJU1RaRTZpTEZUOXJERHR5MlVNS3FoeHgtUmQycVZHSnlyT2VMZ05ubTZJbnA1MHNnY3F2Zk9WNXktMlZBc2dUT2JhdHNKZHo3WkZyUWs?oc=5",
    "source": "Aju Press",
    "pubDate": "2026-12-18T03:04:00Z"
-  },
-  {
-   "title": "SK hynix partners with Ministry of Planning and Budget to support AI-driven climate tech firms",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XNGZBWl9UWGRjV2VpSzI0VDZKWE80bnFESE5GTmZxaE5MRTg0LTdSbGlxZGpHMTR2MFVPVW1OWUNUdlpEUE4wTlREYzRPMnloZ2theDY0RQ?oc=5",
-   "source": "헤럴드경제",
-   "pubDate": "2026-12-18T03:00:00Z"
   },
   {
    "title": "SK hynix, Ministry of Planning and Budget Sign MOU to Foster Carbon Removal Industry",
@@ -411,6 +435,12 @@
    "pubDate": "2026-12-17T18:04:28Z"
   },
   {
+   "title": "Dynamic projection technique keeps colors and textures aligned as objects move",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVRybkZzWHFXX3U5NUpCWlhXTDFjVXBKYWNPMXM3My1rTG1vakhvQUwxUndfcTZTYlF3NHNYRXRvZ3hmbUI3UUxMc09rTkpRcVgzRk92Z3dGYlVPcDA0MFR5V2RLV1EzT1k2ODF0YTQtOXN0RmtPMUhNYW4zQWlheA?oc=5",
+   "source": "Tech Xplore",
+   "pubDate": "2026-12-17T17:40:06Z"
+  },
+  {
    "title": "New cookstove turns farm waste into low-smoke fuel for rural African households",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiUUJTN0c3dHJYQzYtdGNfRUI4LWNSV0dsYjd1Q3RxNHFlbnVWcWpwM3B4NjJjYnlBNWQ0ODVzQjh3ZDR2RzZVOS10WUpLQkE5S1FwdHBucHFGZUZNRzJkM1cyQ3QzVGE1WlBLbFVPRmZhQkZhTlhDM0pBLXktYmM?oc=5",
    "source": "Tech Xplore",
@@ -453,16 +483,16 @@
    "pubDate": "2026-12-17T13:30:00Z"
   },
   {
+   "title": "Morgan Stanley Sees ‘Pockets Of Opportunity’ In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZURpS056Mlpzby04amFkbFAyUUk4TnpPblk5cjVNejcwdS1lYUlGTlloN0JjWVpndkEwWnlreXBxYmxQaTMwTUgtcVRxUFBRMk1uWG5acjB0R2FmZzZFcmhxSGhNdENZYnllUXQyR0kwQ0ZGRWxYWF9VLTZiTW1fVFA1cGJBbDB1d0NLUG1VcHlfdlMtUnNVdVk3QVdndFBUN3dYYzlxUnBLY2hmUDVIR2NhU2IxaWZ2cmprM250WjBUV0dTS1JmMjZ2UGZ1OGVyZHJuTzU1dWlwRHpGWnRPV2xWaDQtMHYyUFI2MU5lMlFaOVl5LThMMmtlS2xCbEZNMndEMWctVGpKWkE?oc=5",
+   "source": "Stocktwits",
+   "pubDate": "2026-12-17T13:16:10Z"
+  },
+  {
    "title": "Horizon Europe, Clean Tech, Startups: Ursula's Big India-EU Cooperation Agenda",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLWhYUEtOaFFNUmsxemgzWVZseXVjcUkyR2UycGxnVFljc1FjMTBKU0ZGT1c1UEFrYWNWWE0zZ002UXg4LW5MUmtuZllwWE1Sc2Z4aFB0bjZCTUhxYmROX2V5d1RnS3V6WWRCTFpuaFEzUVRiN3pocW5tb2ZLX1l1MHdoTFFCVDhEMlRpWnRoRnRkRy1pckNHZUhEb296eDFQLXVtd1dGMXBLU28zTS1xdkc0bUphcjZrVGhuaVhLOEd4dlBjZzZ0N1RSa1FBYXFqOUxhU1NBbUVpZVXSAeABQVVfeXFMTWdGZEN0ZEI3RE5naXBZYVJIV3dPTi1jeDBBUnF6bTFwVW5CcWFlOHN2dFV6ak1zR0h1SmdCVWVVdXczYVpvMEZIMWRCWVZUZUdaTlZKcXJtNm1IOFgtd0FPYzFGV3RNYzV4SUdKQkpSTzhXMWk5QWEzbVJEZlVnQmdPdkZSVGRXWGpGVkM5ckFHNXdybnhFaWJrYXF0TzVzT0Q5YS1UVHFuZGVWdkFtZDFDVVh2N08ycWk5bDktZXV4d1pOOXZqdE43dlEtTktkU2xWc3J6bTFweDVEbGRlVWc?oc=5",
    "source": "Business Today",
    "pubDate": "2026-12-17T12:01:22Z"
-  },
-  {
-   "title": "African Export-Import Bank - African Export-Import Bank - Transforming Africa's Trade",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzZjOWRxSHBVOGVEZXZXM20wMWg0TVpXSGdGQnNHNDFhV2lNYjRLVXpieDRQYUxzMjZkd2kwdmRoMTdtVUFKNjR2QVZYMUExZmt5SXhyRFNrR3p0Z3RZX3VFMkI0bmRrV2ZTUU9iTUt0QXF3NC1Wam8xQWU3dHdvYzBSd3VxRDZlUGpULWx3VVhrQ0s0cXhxZlA3bHA4S2s2c3FNczR3ZnM2VlF6U2Nkemxjb1p2QkRCd1IzRXUtWWZpN2R2QTUyaERzTTlvTE5lUzZHcTdsSWNaUFdZ?oc=5",
-   "source": "Afreximbank",
-   "pubDate": "2026-12-17T12:01:04Z"
   },
   {
    "title": "From waste to walls: Growing buildings out of seaweed",
@@ -507,8 +537,14 @@
    "pubDate": "2026-12-17T10:40:04Z"
   },
   {
+   "title": "Pakistan and China discuss proposed Green Agriculture Park for farming technology transfer",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVFXR25jcFN5YUlwQjhETDNNWjhHMGMzRjJmVndPRVQ5QjRIVzBKT1pyMmxBNlh4dEdNNm5MbkQ2ZnlKS3ZMTnFVYWtOOHVLdWRGOTdQYmk2dENhdFFRUlNOdFZZeXIxV0RaU2tTZkVCZ0lseFhsNENvNmVadkZqQk1LaWlaMzhfaHVRcjBOeXlMYy1pX1M3N1lQTQ?oc=5",
+   "source": "UrduPoint",
+   "pubDate": "2026-12-17T10:15:08Z"
+  },
+  {
    "title": "Mizoram launches first carbon credit project in Serchhip to boost climate action and community income",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFVRdmltbjdReUFLYkdiSWg2V19ZclJXTkJraFJmVXNmRWFyWGltaVlzbHFQejlabTZ5SW0yeTZwSWJkbkxIdElFYWlodTZjQjh5Ukg1ZmYydS13bUxXNFJHOFgtNWZwVzhIMnpnc3NQc0hGNjVOYk5GYkgxdVd0bFRmMGF1WnllYkxKOGdlelJmQThUU0ZpWEx1V1p2RW9QM1FJTElkZXVveWQwY28tSFhFeWdUeDU3bFVLNXpiNjVzTWwwSVlEa0ZpNTNIUdIB0wFBVV95cUxPcHRvNGpLLXhfbUpKTGNnTTI5YjFnZjBNbVU1ZkFvNkc0UWxMb2pZeVdOVkIxRC1hVE9tanpYblRvWWx1dGZhTGFDRUJhUllRMFRPcjdRa0ZfTTh6RzMxTmtZMlVqTnhlTWM2V2dWdXJsSDU1YmI3OXpULWpTb2Zvay0wRm5RT0VyZEd5eXRYcGhhcjR3aDAydjFidlF2S1pLaEFIM0RKN2dXYmVUbmlHblVYbjY4MUtWaUhDa2dRcDJZYTlmYTVJdXFiYjV1Vm9EZTZV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ01iSmNpalR1SklsZUdqM3RINnNKbloxUUZEdHo2blRiU2hDT1VnV2V2VG92c1dmMUR0aDBJbHZ0a2hhc0Uwa05uR3BLUGpqYTJ0by1LSEhjcVlYQnZBLWhQZmVNbmp2ZVlPYWFyTzBQUUw1TGdubklnT01fOWRPczFOcDNMUXg5dW9XODdFd3ZLUERhMmxxSzQ3Z2lGNVpPbnc3WlBKWnU3Mloxb0djSVFCME0yN3VTUUdpdC1zc19TMHBYRXhRNnFJdDFzclVUVnQ5OXpqbVBVcDVHLXhRNWpfYU9jYjJheTVvcTM4YUhYbDY00gH6AUFVX3lxTE5WcHZLMG1HaHo0cGIwRjhrdmM5bEhjYkxGTmdZTWFKc2E1b2RMampXRFd0akZxeW1oNUgteVVOb2hCeDl6Rzg4SE1BMWhCcG9ocUxsSnJYSVY4MkZuSGtRM0pLWUhQLVBwQWFvemZ0REUtUEVVRmRrX3JLbmpkaFpkaVZOVm8zYVBUTzlIWGlQdlVOLW5MdWpLa3lRYTRVZkZKUG1QZGIwN1ZZcUZOVDQ4TjNyUXVTMFpfNEJDNHJKM1ZtbUlHS2IybFFlQktIcTZaOWdGeFlNOXZuTGp0d3Ewbm5zdzBGMmJ1bGx2bFY4NVA0OTJnMmNhRnc?oc=5",
    "source": "India Today NE",
    "pubDate": "2026-12-17T09:41:30Z"
   },
@@ -517,12 +553,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2RYM0wyT1FVVW9RRWoxcWJ1VWZNQzRsblNhQzAwb1ptMkRLeTdyX2wxbFM3NWNadlVzck8xWE1tcFdDNU1vLXk3WlEwbDhkVFcwRllad2x4YUZWdm4xOVcyOVFYSUxrbnhvYUNyc2ZOUzk5U2JyVDIzTkQ4aWlINE41WFppZkI0N0ZzeGo4R0ZQUVVhZnpwZ21pQkFva2VuMVZPLUMxQk0?oc=5",
    "source": "The Kathmandu Post",
    "pubDate": "2026-12-17T08:18:52Z"
-  },
-  {
-   "title": "Morgan Stanley Sees ‘Pockets Of Opportunity’ In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZURpS056Mlpzby04amFkbFAyUUk4TnpPblk5cjVNejcwdS1lYUlGTlloN0JjWVpndkEwWnlreXBxYmxQaTMwTUgtcVRxUFBRMk1uWG5acjB0R2FmZzZFcmhxSGhNdENZYnllUXQyR0kwQ0ZGRWxYWF9VLTZiTW1fVFA1cGJBbDB1d0NLUG1VcHlfdlMtUnNVdVk3QVdndFBUN3dYYzlxUnBLY2hmUDVIR2NhU2IxaWZ2cmprM250WjBUV0dTS1JmMjZ2UGZ1OGVyZHJuTzU1dWlwRHpGWnRPV2xWaDQtMHYyUFI2MU5lMlFaOVl5LThMMmtlS2xCbEZNMndEMWctVGpKWkE?oc=5",
-   "source": "Stocktwits",
-   "pubDate": "2026-12-17T08:18:00Z"
   },
   {
    "title": "A $1 Billion, 10-year Climate Tech Investment Effort To Come In Massachusetts",
@@ -627,22 +657,10 @@
    "pubDate": "2026-12-16T19:20:02Z"
   },
   {
-   "title": "Game theory could make self-driving cars safer",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1N1Izbmh3anVxVkIyQ2RxWkl3aE4tbDhnWkdEU3pMY2pKMllmNnl4dFF1N0lXek94RU1xRnlfZktSUU1tSzhzbzBUWUZFVGdPc05wV3gtNlUxX2hkX29STkdORzhWQ1ZsTDAxaC12OEg?oc=5",
-   "source": "Tech Xplore",
-   "pubDate": "2026-12-16T18:10:01Z"
-  },
-  {
    "title": "AI sharpens HDR photos by accounting for how cameras respond to light",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtYlJCLW9ZektpZmxnVlo2c0hwWUlvY0w2aW5CUkMzTWo1cUJVdkcyVjYxa3lwbUd0YXVsek9WQXhwSlp4UFhOUEg0bm1BR2xmRXl5eE1SMHhTdUZwVkNUUHZaTjc4eTc2YnVZVHhGdDFzMkR1VVVaX3BqZ0d6NW8?oc=5",
    "source": "Tech Xplore",
    "pubDate": "2026-12-16T17:50:02Z"
-  },
-  {
-   "title": "Smart insoles to protect workers in physically demanding jobs",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXRGbjYzUXdsaVJkNkc3VVZMSUxJZnBxTGl0ZS0wU2pZU3FLU0ZCU2F5cTBMb0VtVk4weUJPOEZnMEhQelhoaVF5c0FGRHJYR1Fjd1FLZE1zaHdIQldoRlN1NTMzOW9CcHRQbllJMnI3RFNPNXBTb1NfUFI5c3FtT2hlMlFpSUpyZ1NN?oc=5",
-   "source": "Tech Xplore",
-   "pubDate": "2026-12-16T17:20:01Z"
   },
   {
    "title": "India-EU FTA to enhance cooperation in renewables, clean tech, and manufacturing",
@@ -723,6 +741,12 @@
    "pubDate": "2026-12-16T10:36:26Z"
   },
   {
+   "title": "Australia's hacking crisis a sign of AI future to come",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFVfRXN3VjEtOXF3ODRuSDVCbW9HSzRCczR5S3VtaklFaHJ5U3JRTEY1bDhOa1oxU2ZmY3pPY0lGc0JGQU1qZFN3eFYtZE5IY3ltajRVOFpCTl8xSm11YXktdklfMFpqOVZiZ3hyY0s1NVIzOGhCS2VxTHBsQjc3bA?oc=5",
+   "source": "Tech Xplore",
+   "pubDate": "2026-12-16T10:20:01Z"
+  },
+  {
    "title": "Silversun takes a stake in Swissroc Energy to expand solar energy contracting in Switzerland",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWEJMNDBCTks3LW9JbjJhUlVqTnQ2aVUta1ZGSmhnZG1Eb1d0YnpOdG04aTlycVFwemI4M2lvY29WV0xONURvVWx6czl4eTNnaHU3c2dXYnJzajZ5TVU4YmFtNm44U0czOC1qUnk2M2lacm1MdFVaVzRMbUw0ZDJINVJkREx2c0FxTE1vV0hqRzFqNXl2YTFnLS1LMTh0TjZ3Q2NlSW5yenU3M3R6MzBZanp4T0YtQQ?oc=5",
    "source": "Greater Geneva Bern area (GGBa)",
@@ -793,12 +817,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOE12ckRZQWVHU1JBMGNhc28xWDBEYldzdC1vSndSS3BsbjVXbnY4czJmdHVoMUt1R3kwRm9rYzFZNkZmY1ZYNTYtdGpMQ0pUUmVONmkxY21obEM2cm1jd05yY2R6VE9PWGFZalFySVZPMmtYanE3dzFzT0JKNUFfWFpLdFNfbDFzcG9wNTRLdDlvMGR3ekhpZjRKRjBienhBd2RrSW5GNjdjY1c2dXZ0TXg1R3NPanA5UnBJSVZoUTdJbzROWWNtaTFtaS1uUkJuU3NPeHpQSl9XVTBBRmlPb2hNS216ZGtTOXln?oc=5",
    "source": "Kalkine",
    "pubDate": "2026-12-15T23:15:02Z"
-  },
-  {
-   "title": "Kwetta's Ampol deal takes Napier EV tech to Australia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBLejM1ekRzemg1SWMxcnRQVC1NVlZUS0JjdlA4WG83SXF3aGdjZy1FbEFDSFh4cTY5Wi1pd3lFeTg4ZDRSdVFBM1hpS3p1N1VCSmZySFZ2QjIyR3FJdHU0NFY1TE96Ukc0TlRMNHhIcjhSQU5MQU1QbTVVbjE3MmxHeXc1R2c?oc=5",
-   "source": "B2B News",
-   "pubDate": "2026-12-15T20:47:36Z"
   },
   {
    "title": "EU unveils rules to boost recycling of strategic materials",
@@ -927,6 +945,12 @@
    "pubDate": "2026-12-15T13:26:40Z"
   },
   {
+   "title": "Q&A: How close is AI to helping criminals expose your secrets?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1X2xnLXkza3JfdG5aY1duSkpxeC12X1REdDNTaUdKN2pGMFE0UWtsV0hWYU1LckU2eDZGQmd2VEpFdjNKTU1Eb2pvaDZLaW9HM055NnY4dVJzR1lOWFVYSzNXSFdHUXpNdXNBOUtxaTJsamdzY0VNWEp4Zw?oc=5",
+   "source": "Tech Xplore",
+   "pubDate": "2026-12-15T13:20:04Z"
+  },
+  {
    "title": "Nepal, South Korea discuss cooperation on climate change and green technology",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUhSNjJnUmFPaTBaWk45RGt2WXlLWXUzb08yOXMtTzZraHU5LWR4Wksxd1d1SkZ5eWg3S0hoYmp2WFZXcU9UbG05TEY4RG56SlRRbnhhZjJUcDZLTGRzcFNuMTFUOUp4Wk16QWsyUXloMXBVOU1MSXY5cEpuOThsUU5RWWEzZDdaeFJKS0hRQ2gxampSbktlZWxxUkNVV2hYVmFGLWdpOWI2N0tWUWZHYkluUENBdzDSAVxBVV95cUxOX1IwZnFJOHJrRTM0TVdscGRxT1UzZ3p4TnhLYWZsWlZYRGZ0UjdqajZJcm9jTEE3dVY5TUpxRzFqMU9SM1RDUnV6amJieUFNS0g4Z2tJdGY1dllpYg?oc=5",
    "source": "The Himalayan Times",
@@ -1011,16 +1035,16 @@
    "pubDate": "2026-12-15T06:45:33Z"
   },
   {
+   "title": "Global X CleanTech UCITS ETF USD Acc (CT3C.DE)",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vMzN4dC1MZDVTT1dfaHZLcHZjSUROYnNLODA3WjZCcC1OMDZBOGp0czNBeXZHdEpvUV9MZzIzWWUzS0VkUWZsd05McTQ3NGtvbWJCZHNmcHA1Y1V3?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "pubDate": "2026-12-15T06:30:37Z"
+  },
+  {
    "title": "Envision Energy and Tài Tâm Group Deepen Strategic Partnership with 84 MW Wind Projects in Vietnam, Strengthening Southeast Asia's Future Energy Systems",
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQamZKMWhBM3dIX1ktSlZzYnQ3N1hpeGVUeUphclFPWUQtQU9aQ25WbEpycllTM1JDN2lBdDZwSkx0SllyN18zRFJOZWhCVndTSnR3R0Juc0k2bk03aWNlZ0xkS0FhQ09mREhBcUxwRVlUMVVSdHlNZ2hsN1Y4RElVOG5kQ2pYb182UmVoWFBqbS1Wdms0ei01OG5MV2lSMU53NjZOYzRpYXhUZ2hCLTVsVEo0ME5kU2xBd0V6OWhRbXl3WkpjcWdjZnl2aXVWbWlCNk1tWHZ2WDY2MHh6NldfNWQ5M3Vrblp2akdRREU4dzJ3LWQ5X09BajhqWnpEVGtYdmx3eFptZS1ZVTdJcENwaWJ5YW53S254aXk5WFRMNA?oc=5",
    "source": "The Malaysian Reserve",
    "pubDate": "2026-12-15T06:19:55Z"
-  },
-  {
-   "title": "Repositioning Vietnam's shipbuilding industry within the green value chain.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSGlSY25hclRhNkUxT2s2MTdPcG41YjJMYzkwdS12LTlyb2l2Nnl6Z2JGb3BYekpqcWFzV19OVldDcVpKbkQtTmdRZzRiUEZNSjNydXhaOGtQYktFV1JpeEFqRFlTdTlEUUN6U2RzMVlDMGlrLUp3cHJJX0tQcC1ldS1FMmRKT3RMeU9XeDNZZWN6MzRNLVd3?oc=5",
-   "source": "Vietnam.vn",
-   "pubDate": "2026-12-15T03:35:52Z"
   },
   {
    "title": "China eyes joint ventures in agriculture, livestock sectors",
@@ -1035,10 +1059,28 @@
    "pubDate": "2026-12-15T03:05:46Z"
   },
   {
+   "title": "Q&A: Building Canada, Trade Diversification Create Opportunities for Cleantech to Shine, Gamble Says",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0sxV2liUi1sSUNvMHQtd1ZCUmx5MEF2Sjd4Q1Uwb3d0NlBFNFF3dkxpaU8xaTMwRHJZdDRtXzNoNEFBa21manNiMmQwODVnR090NzJUS2E0anpxSUJ3MHNYaF92YnBjSUcxM0syWUM0ZHQ0M0hqQlBVdmRSVERlbDBOdXFvVFpXOE5hSUNIZEotbEJ3VWZZMXUwcl93bnlpOGNsblhMXzFJZTk4NUFSdUtCSVFWR2gyQ1JNS3VabHVXRF9k?oc=5",
+   "source": "The Energy Mix",
+   "pubDate": "2026-12-15T02:30:50Z"
+  },
+  {
+   "title": "EU Puts $3.6 Billion of New $5.6 Billion Innovation Fund Round Into Net-Zero Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ua2ZzTHdXWnJfMGtQOUtlaDVMVU8xdndKT2o3NVZqLWlsbGNHSGNpeVhUQVdyOEpFYTEydW96ZlhSVEVuWlhNWnduRzBnR2ZYNGZJVTN6dU05a2JNXzQ4REhXUTFSdzc5?oc=5",
+   "source": "ESG News",
+   "pubDate": "2026-12-14T19:42:03Z"
+  },
+  {
    "title": "A privacy-preserving camera that collects as little information as necessary",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyamJMQlFGOV95MVVTdC1OMk5neGdWOF9aQnJ5ajNFd19PVGE3LVp4a0NYNDVpREFTRGptbk93UndBWW1BUzZPVks2dHpXV1AxeDhUQjZUb2F0bzdmNkt4Yk5MU2MxUQ?oc=5",
    "source": "Tech Xplore",
    "pubDate": "2026-12-14T19:00:10Z"
+  },
+  {
+   "title": "Dual-site additive stabilizes perovskite solar cells by binding lithium ions",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3hGTXZBcmhkR0JwMExmNG9hU05VdnUyXzU1VWlmdlQtLVhfOUxWMDF6YXY5dzJxU0QtVEZ5ZnVQbFVTN0xGeUt3X1o4c1E0eWpsTmF0dXJxdUhUT0U3SWRxTC1fZVFPMTFvNkVub2tsU000ZnhCVkFWaFpiMGN5TTR0MG94eEhr?oc=5",
+   "source": "Tech Xplore",
+   "pubDate": "2026-12-14T18:20:10Z"
   },
   {
    "title": "Austria's Green Tech Valley revenues reach 8.2 billion",
@@ -1093,36 +1135,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR25ZRHJkVHdtVFlucktKbWtyV21vRWJ0S0JLWVdZckVSWk9VdUhnckFtc2xQVlJZTEk2MkJDN1A5ajVjVjUtaUplcUpBVG9HMHQzeThFWjBWdDdsQWxfM1QyM3BmOHlGUTgtM1h4Z2pFUDlaeEwwYUpReGt0T1dBYXRHWFdwWTVnZ1ZvWjdhSy1aaVg1dW01NjEySlA4UQ?oc=5",
    "source": "Clean Energy Finance Corporation",
    "pubDate": "2026-12-14T07:27:43Z"
-  },
-  {
-   "title": "HK builds ESG ecosystem on talent, corporate disclosure, and capital market certification with inherent advantages: InvestHK",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNby1pYzk0THZ5R0MtYXBQMlNzeE1WX1hwZ1ZFWmJNOENXM3pyZ1VxNjY2aW9zYVRBeGI3Rnk3QTh3VDJjaEdQc3dpVFpkQS1saFRLNGlTQngtbFFKNmg0NEhtakNYaTBXSER5bVVGT2ZmbWJfVkIyc3NQN09XM1pOdDZTalBFMHRpZHFEeGtRUlZKZnZiSEp0aWk2WEN1QVBtMEtpeEJnVmdjYnA4azBnZmNFcWpuMVhEbGotdkVOaW0tdTNKZ2JYRmw1SVFQUUNwb05oWVMxMVNPX0c3aXBNbHBZczB6Q0Rib21NNF93OE5DQk0tTkFyNzEyNG1FRFAwT3IybWtQamRVQQ?oc=5",
-   "source": "The Standard (HK)",
-   "pubDate": "2026-12-14T04:40:13Z"
-  },
-  {
-   "title": "Consultation on the waste incident response plan until 2030",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWhnZWFDZG9lMTVINEM3bjJUWlJYLUxEWmdPRmtzeDcwSEllQTRIM21DRVlXRG5yY25yeFZ2V3ZySDlGRC02Sm5nV1VxVXU3d0plRVY3YksyNGkwVlpnakNGekNqOVpRR3ZsUjlPak4wZF9hOUFtNW5vYnFXTEFmcGxUbUJfYWM?oc=5",
-   "source": "Vietnam.vn",
-   "pubDate": "2026-12-14T04:27:28Z"
-  },
-  {
-   "title": "Hyderabad to host international green technology, policy and finance conference in April 2027",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFFya1FsNmpCR08wZ1oxOHpONXRzQ1Z4SEpXS2dvU3plRXJsN1ZfX1Z0NlZpWXdaQ1RwR0l4cVY5T285WS1WTXJYZThhaHNRQWlwTkJOSFFVU2tIUHFEX2Q1cUZpM0RfSTBZQmo1OS1IdFM1ZUllcjZBTjJOMWVqT0RrY1U5U21PcWc?oc=5",
-   "source": "Hyderabad Mail",
-   "pubDate": "2026-12-14T04:20:28Z"
-  },
-  {
-   "title": "Print industry told to embrace green technology, AI",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd19hRTJCRG1kYWx1bDN4b2F3azdKZkt0Z2s0MjJfYUVfbktab2NkNGhXa0V2X3pwMnBHdHkyMUZES2R4N1VBTEZqdl9wcGFadHVhN2xZSEllX1RXS2h6bldpRC1BN20yejFtdXIybk93b25QWlo1TUd3NVlCTkZKbzI0TlZiLWlscElSZmI4WlZwLUZMeVVJQXdndGUtZ1dxckoxMVc3M3VDbGE5d3ZONDlBTlZkSC1B0gHGAUFVX3lxTE9TMk1TY0E5R1dpeDFmc1MwdmdkOWRycjVxRFNibi1ROVQ5a1MyMV96d1B6THl2U1g5dmN5djZRVl9RSFZWV1hSTGRROV84QmwteDF6YWFjVHktV0t3QXNvazZKVldLNDVSQWRvVHU1ZnFUZ2VYUjBKY0lVVmdKai1kcVkzOThoVWtmOXNEZkxRbzY4aUMwVTlGd2lqMWR0UkQyMC1kTFRMNFpnc19IQ3JlUkM0MnB2M1ZUazVKWEkxLWFoY2YzQQ?oc=5",
-   "source": "The New Indian Express",
-   "pubDate": "2026-12-14T03:31:10Z"
-  },
-  {
-   "title": "Data Centers' Rapid Expansion Threatens Green Technology Revolution and Job Market",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzdZZDVSb2ZjeG9QaDRha29nS0tWdl9rZ2piY3VoaHZMbHEyWXhQT295eWJ2T3pva3JxajBSZ1BsdE1NWENXaHh0OC1xYWJIZTJya1c5Z1JJWFo5Q2lqSmx1dkhaaDRkdG5hdjNVcTBwRFp6aGR4b2tIajFycU1ZRlZnRGwzMHo5TzRKalBsaXM3SWZhZ2pqXzhESHFHWnJzeVEyNThjTkZYVEw1ZzRMelNB?oc=5",
-   "source": "Ratopati",
-   "pubDate": "2026-12-14T01:29:41Z"
   }
  ]
 }
